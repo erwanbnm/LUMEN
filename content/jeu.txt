@@ -231,3 +231,4 @@
 3|Quel studio danois a créé Limbo et Inside, jeux en clair-obscur sans dialogue ?|Playdead|Tarsier|IO Interactive|Hazelight|IO Interactive, également danois, est le studio de la série Hitman.
 3|Quel studio danois a créé la série Hitman, avec l'agent 47 ?|IO Interactive|Playdead|Remedy|Avalanche|L'agent 47, chauve avec un code-barres tatoué sur la nuque, est un tueur à gages cloné.
 3|Quel studio français, fondé à Lyon, a créé Dishonored ?|Arkane Studios|Ubisoft|Dontnod|Quantic Dream|Il appartient aujourd'hui à Microsoft. Ses jeux sont réputés pour leur liberté d'approche et leur level design.
+3|Quel studio a développé le jeu d'énigmes Myst, sorti en 1993 ?|Cyan|Sierra On-Line|LucasArts|Westwood|Créé par les frères Rand et Robyn Miller, il est resté le jeu PC le plus vendu jusqu'à l'arrivée des Sims.
